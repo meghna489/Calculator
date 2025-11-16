@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+    <div class="calculator">
+        <div class="header">
+            <div class="title">Calculator</div>
+            <button class="theme-toggle" onclick="toggleTheme()"></button>
+        </div>
+        
+        <div class="display">
+            <div class="previous-operand" id="previousOperand"></div>
+            <div class="current-operand" id="currentOperand">0</div>
+        </div>
+
+        <div class="buttons">
+            <button class="clear span-two" onclick="calc.clear()">AC</button>
+            <button class="operator" onclick="calc.delete()">DEL</button>
+            <button class="operator" onclick="calc.chooseOperation('÷')">÷</button>
+
+            <button onclick="calc.appendNumber('7')">7</button>
+            <button onclick="calc.appendNumber('8')">8</button>
+            <button onclick="calc.appendNumber('9')">9</button>
+            <button class="operator" onclick="calc.chooseOperation('×')">×</button>
+
+            <button onclick="calc.appendNumber('4')">4</button>
+            <button onclick="calc.appendNumber('5')">5</button>
+            <button onclick="calc.appendNumber('6')">6</button>
+            <button class="operator" onclick="calc.chooseOperation('-')">−</button>
+
+            <button onclick="calc.appendNumber('1')">1</button>
+            <button onclick="calc.appendNumber('2')">2</button>
+            <button onclick="calc.appendNumber('3')">3</button>
+            <button class="operator" onclick="calc.chooseOperation('+')">+</button>
+
+            <button onclick="calc.appendNumber('0')">0</button>
+            <button onclick="calc.appendNumber('.')">.</button>
+            <button class="equals" onclick="calc.compute()">=</button>
+
+            <button class="operator" onclick="calc.chooseOperation('^')">x²</button>
+            <button class="operator" onclick="calc.squareRoot()">√</button>
+            <button class="operator" onclick="calc.percentage()">%</button>
+            <button class="operator" onclick="calc.toggleSign()">+/−</button>
+        </div>
+    </div>
+
+<script src="script.js"></script>       
+</body>
+</html>
